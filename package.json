@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "hasha": "^7.0.0",
-    "sax": "^1.2.4",
+    "sax": "^2.0.0",
     "url-resolver-fs": "^8.0.6"
   },
   "devDependencies": {
